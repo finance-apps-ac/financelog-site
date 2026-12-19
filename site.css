@@ -8,8 +8,8 @@ img{max-width:100%;height:auto}
 
 .nav{display:flex;justify-content:space-between;align-items:center;padding:20px 48px;padding-top:max(20px,env(safe-area-inset-top));max-width:1200px;margin:auto}
 .logo{display:inline-flex;align-items:flex-end;font-weight:700;font-size:24px;letter-spacing:-.02em;line-height:1;color:var(--tx)}
-.logo img{height:22px;width:auto;margin:0 -2px 0 -1px;position:relative;top:2px}
-.logo.small{font-size:17px}.logo.small img{height:16px;top:1px;margin-right:-1px}
+.logo img{height:26px;width:auto;margin:0 0 0 -1px;position:relative;top:3px}
+.logo.small{font-size:17px}.logo.small img{height:19px;top:2px;margin-right:0}
 nav{display:flex;gap:28px;font-size:15px;color:var(--mu)}nav a:hover{color:var(--tx)}
 
 section{max-width:1200px;margin:auto;padding:56px 48px}
