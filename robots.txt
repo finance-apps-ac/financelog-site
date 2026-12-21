@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /apps/
 
 Sitemap: https://financelog.app/sitemap.xml
