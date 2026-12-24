@@ -52,7 +52,7 @@ footer{max-width:1200px;margin:auto;padding:38px 48px 50px;padding-bottom:max(50
 
 @media(max-width:960px){.hero{grid-template-columns:1fr}.phones{margin:0 auto;height:min(520px,95vw)}h1{font-size:48px}section{padding:44px 32px}.grid,.ggrid{gap:14px}.app{padding:16px}.ah{gap:10px}.ic{width:44px;height:44px;border-radius:11px}.app h3{font-size:18px}.app .b{padding:8px 10px;font-size:12px}.g h3{font-size:16px}.feats li{gap:10px}.fi{width:32px;height:32px;border-radius:9px}.fi svg{width:17px;height:17px}.feats b{font-size:14px}.feats div span{font-size:12.5px}.gt{padding:12px 14px 16px}footer{grid-template-columns:1fr 1fr;padding:34px 32px 44px}}
 @media(max-width:640px){.nav{padding:16px 20px}nav{gap:18px;font-size:14px}section{padding:32px 20px}h1{font-size:38px}.lead{font-size:17px}.grid,.ggrid{grid-template-columns:1fr}.gh{display:block}.ad{min-height:0}footer{padding:28px 20px 40px}.phones{height:96vw}}
-@media(max-width:380px){nav a:nth-child(2){display:none}h1{font-size:34px}}
+@media(max-width:380px){h1{font-size:34px}}
 
 /* app blocks with picture collages */
 .stack{display:flex;flex-direction:column;gap:26px}
