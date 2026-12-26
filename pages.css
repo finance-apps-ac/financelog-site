@@ -2,7 +2,7 @@
 .pg{max-width:1000px;margin:0 auto;padding:26px 32px 70px}
 .pg nav.crumb{display:block;font-size:13.5px;color:#7F8DA6;margin:0 0 14px}.crumb i{font-style:normal;opacity:.5;margin:0 4px}.crumb a:hover{color:var(--tx)}
 .pg h1{font-size:44px;letter-spacing:-.025em;line-height:1.1;margin:0 0 14px;font-weight:700}
-.pg h1 .two{display:block}.pg h1 .two em{font-style:normal;color:#8DB8B3}
+.pg h1 .two{display:block;font-family:Manrope,-apple-system,system-ui,sans-serif;font-weight:300;font-size:57.6px;letter-spacing:-1.44px;line-height:1.12;margin:4px 0 18px}.pg h1 .two em{font-style:normal;color:#557B78}@media(max-width:720px){.pg h1 .two{font-size:40px;letter-spacing:-1px}html:not([lang=en]) .pg h1 .two{font-size:34px;letter-spacing:-.85px}}
 .pg .applogos a{display:grid;grid-template-columns:auto 1fr;column-gap:13px;align-items:center;align-content:start}.pg .applogos img{width:46px;height:46px;border-radius:11px;display:block}.pg .applogos span{grid-column:1/-1;margin-top:12px}
 .pg .plead{font-size:19px;line-height:1.55;color:#B4C0D4;max-width:720px;margin:0 0 30px;text-wrap:pretty}
 .pg h2{font-size:25px;letter-spacing:-.015em;margin:0 0 14px;line-height:1.2;text-wrap:balance}.pg h3{font-size:18px;margin:22px 0 6px}
