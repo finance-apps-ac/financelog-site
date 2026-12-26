@@ -1,4 +1,4 @@
-:root{--bg:#0B1220;--card:#111A2C;--ln:#22304A;--tx:#EEF3FA;--mu:#94A3BD;--ac:#2FD3C6;--on:#06201E;color-scheme:dark}
+:root{--bg:#0B1220;--card:#111A2C;--ln:#22304A;--tx:#EEF3FA;--mu:#94A3BD;--ac:#8DB8B3;--on:#06201E;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,system-ui,sans-serif;color:var(--tx);-webkit-font-smoothing:antialiased;background:radial-gradient(900px 500px at 75% 0%,rgba(47,211,198,.12),transparent 60%),var(--bg);background-color:var(--bg);overflow-x:hidden}
