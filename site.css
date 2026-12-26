@@ -79,3 +79,6 @@ footer{max-width:1200px;margin:auto;padding:38px 48px 50px;padding-bottom:max(50
 @media(max-width:640px){.appx,.appx:nth-child(even){padding:14px;border-radius:22px}.info h3{font-size:22px}.info .ad{font-size:15px}
  .collage,.col{gap:10px}.t{border-radius:14px}.t figcaption{padding:9px 10px 11px}.t figcaption b{font-size:13px;gap:6px;align-items:flex-start;line-height:1.25}.t figcaption b::before{width:6px;height:6px;margin-top:4px}.t figcaption span{font-size:11.5px;padding-left:12px}}
 .t.wide{grid-column:1/-1}
+
+/* small labels in sea glass, Dec 26 2026 */
+.s-tl .kick,.s-pnl .kick,.s-bud .kick,.s-tl .ck,.s-tl .ak,.bhead .btag.btag,.s-tl .btag.btag,.s-pnl .btag.btag,.s-bud .btag.btag{color:#8DB8B3!important}
