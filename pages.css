@@ -20,7 +20,7 @@
 .calc .big{font-size:15px;color:#B4C0D4;margin:0}.calc .big b{display:block;font-size:52px;line-height:1.08;letter-spacing:-.035em;color:#5FE3D6;font-variant-numeric:tabular-nums;margin:4px 0 2px;overflow-wrap:anywhere}
 .calc .big b.neg,.calc dd.neg{color:#F0747F}
 .calc dl{margin:16px 0 0;display:grid;gap:0}.calc dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.08)}
-.calc dt{color:#9FAEC6;font-size:15px}.calc dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;font-size:15.5px;text-align:right}
+.calc dt{color:#9FAEC6;font-size:15px}.calc dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;font-size:15.5px;text-align:right;flex:none;max-width:60%}
 .calc .say{margin:14px 0 0;font-size:14.5px;line-height:1.5;color:#B4C0D4}.calc .say.warn{color:#FFC46B}
 .pgnote{font-size:13.5px!important;color:#8896AE!important;margin:12px 2px 0!important}
 .tb{overflow-x:auto;border:1px solid var(--ln);border-radius:16px;max-width:720px;margin:0 0 14px}.tb table{border-collapse:collapse;width:100%;font-size:15.5px;font-variant-numeric:tabular-nums}
